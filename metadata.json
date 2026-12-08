@@ -1,0 +1,6 @@
+{
+  "name": "French Defence Studio",
+  "description": "Interactive French Defence chess repertoire explorer, opening trainer, and PGN game analyzer with candidate move explanations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
