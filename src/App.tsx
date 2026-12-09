@@ -133,6 +133,13 @@ export default function App() {
         )}
         {activeTab === 'ideas' && <KeyIdeasGuide boardTheme={boardTheme} />}
       </main>
+
+      <footer className="border-t border-stone-200 bg-white/70">
+        <div className="max-w-[1360px] mx-auto px-4 sm:px-6 py-3 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-stone-500">
+          <span>French Defence Studio · Interactive Repertoire, Trainer &amp; PGN Analyzer</span>
+          <span>1. e4 e6 — Winawer, Classical, Advance, Tarrasch &amp; Rubinstein</span>
+        </div>
+      </footer>
     </div>
   );
 }
